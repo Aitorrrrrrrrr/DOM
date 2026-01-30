@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #titulo{background-color:pink;color:rgb(0, 99, 99);}
+    </style>
+</head>
+<body>
+    <h1 id="titulo">Con javascript puedo accerder al DOM</h1>
+    <button onclick="cambiaTexto()">Cambiar texto</button>
+    <button onclick="cambiaImagen()">Cambiar imagen</button>
+    <button onclick="cambiaCSS()">Cambiar CSS</button>
+    <button onclick="reducirImagen()">Cambiar ancho</button>
+    <hr>
+    <img id="imagen" src="mister.jpg" width="400" alt="">
+    <script>
+        function cambiaTexto(){
+            let titulo=document.getElementById("titulo");
+            if ( titulo.innerHTML == "Se puede cambiar el texto"){
+                titulo.innerHTML = "Con javascript puede acceder al DOM"
+
+            } else {
+                 titulo.innerHTML= "Se puede cambiar el texto"
+            }
+         
+        }
+        function cambiaImagen(){
+            document.getElementById("imagen").src = "messi.jpg"
+        }
+        function cambiaCSS(){
+            document.getElementById("titulo").style.backgroundColor="blue";
+            document.getElementById("titulo").style.color = "white";
+            document.getElementById("titulo").style.fontFamily = "Arial";
+            document.getElementById("titulo").style.fontSize= "3em";
+        }
+        function reducirImagen(){
+            document.getElementById("imagen").width = 
+            document.getElementById("imagen").width-100;
+        }
+    </script>
+    
+</body>
+</html>
